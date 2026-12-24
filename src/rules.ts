@@ -173,7 +173,7 @@ const createLheading = (core: RegExp, headingInterruptRegex: RegExp, listInterru
     .replace('listInterrupt', listInterrupt)
     .replace(/bull/g, bullet)
     .replace(/blockCode/g, /(?: {4}| {0,3}\t)/)
-    .replace(/fences/g, / {0,3}(?:`{3,}(?=[^`\n]*(?:\n|$))|~{3,})/)
+    .replace(/fences/g, / {0,3}(?:`{3,}[^`\n]*\n|~{3,})/)
     .replace(/blockquote/g, / {0,3}>/)
     .replace(/heading/g, headingInterruptRegex)
     .replace(/hr/g, / {0,3}(?:(?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/)
